@@ -1,14 +1,28 @@
 # Python
 __pycache__/
-*.pyc
-
-# Virtual environment
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
 venv/
 .env
+.venv
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
 
-# IDEs
+# Banco de dados
+*.db
+*.sqlite3
+cafe_manager.db
+
+# IDE
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# OS
-.DS_Store
+# Logs
+*.log
